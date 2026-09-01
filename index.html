@@ -1504,13 +1504,25 @@
         body.rtl #premium-view .hero-content,
         body.rtl #premium-view .hero-content h1,
         body.rtl #premium-view .hero-content p,
-        body.rtl #premium-view .hero-content .hero-tagline {
+        body.rtl #premium-view .hero-content .hero-tagline,
+        body.rtl #contact-hero .hero-content,
+        body.rtl #contact-hero .hero-content h1,
+        body.rtl #contact-hero .hero-content p,
+        body.rtl #contact-hero .hero-content .hero-tagline,
+        body.rtl #contact-view .hero-content,
+        body.rtl #contact-view .hero-content h1,
+        body.rtl #contact-view .hero-content p,
+        body.rtl #contact-view .hero-content .hero-tagline {
             text-align: center !important;
         }
 
-        body.rtl #premium-hero p {
+        body.rtl #premium-hero p,
+        body.rtl #contact-hero p,
+        body.rtl #contact-view .hero-content p {
             margin-left: auto !important;
             margin-right: auto !important;
+            direction: ltr !important;
+            unicode-bidi: plaintext !important;
         }
 
         body.rtl #contact-view .hero-content .btn,
