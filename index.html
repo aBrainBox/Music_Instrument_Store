@@ -507,9 +507,14 @@
         }
 
         #premium-hero .hero-tagline,
-        #premium-hero h1,
+        #premium-hero h1 {
+            text-align: center !important;
+        }
+
         #premium-hero p {
             text-align: center !important;
+            max-width: 600px;
+            margin: 0 auto 40px auto !important;
         }
 
         .hero::-webkit-scrollbar,
@@ -1491,8 +1496,21 @@
         body.rtl #tools-view .hero-content,
         body.rtl #tools-view .hero-content h1,
         body.rtl #tools-view .hero-content p,
-        body.rtl #tools-view .hero-content .hero-tagline {
+        body.rtl #tools-view .hero-content .hero-tagline,
+        body.rtl #premium-hero .hero-content,
+        body.rtl #premium-hero .hero-content h1,
+        body.rtl #premium-hero .hero-content p,
+        body.rtl #premium-hero .hero-content .hero-tagline,
+        body.rtl #premium-view .hero-content,
+        body.rtl #premium-view .hero-content h1,
+        body.rtl #premium-view .hero-content p,
+        body.rtl #premium-view .hero-content .hero-tagline {
             text-align: center !important;
+        }
+
+        body.rtl #premium-hero p {
+            margin-left: auto !important;
+            margin-right: auto !important;
         }
 
         body.rtl #contact-view .hero-content .btn,
@@ -3087,14 +3105,14 @@
         <!-- PAGE 2: HOME PREMIUM -->
         <div id="premium-view" class="view-container" style="display: none;">
 <!-- Premium Hero -->
-            <section id="premium-hero" class="hero" style="display: flex; justify-content: flex-start; background-image: url('assets/images/premium-hero-bg.png');">
+            <section id="premium-hero" class="hero" style="display: flex; justify-content: center; background-image: url('assets/images/premium-hero-bg.png');">
                 <div class="scanline"></div>
                 <div class="hero-overlay premium-hero-overlay"></div>
-                <div class="container hero-content" style="text-align: left; margin: 0;">
-                    <span class="hero-tagline bebas reveal" style="text-align: left;">PREMIUM SELECTIONS</span>
-                    <h1 class="cormorant italic reveal" style="text-align: left;">
+                <div class="container hero-content" style="text-align: center; margin: 0 auto;">
+                    <span class="hero-tagline bebas reveal" style="text-align: center;">PREMIUM SELECTIONS</span>
+                    <h1 class="cormorant italic reveal" style="text-align: center;">
                         The Custom Shop</h1>
-                    <p class="mono reveal" style="text-align: left; margin: 0 0 40px 0;">Exquisite, rare, and master-built instruments for the discerning collector and professional artist.</p>
+                    <p class="mono reveal" style="text-align: center; margin: 0 auto 40px auto; max-width: 600px;">Exquisite, rare, and master-built instruments for the discerning collector and professional artist.</p>
                     <a href="#projects" class="btn btn-primary" onclick="showPage('projects')">View Collections</a>
                 </div>
             </section>
