@@ -172,19 +172,27 @@
         h6 {
             font-family: 'Space Grotesk', sans-serif;
             color: var(--color-text-primary);
-        }
-
-        h1, h2 {
-            font-weight: 700;
-        }
-
-        h3, h4, h5, h6 {
             font-weight: 600;
+        }
+
+        h1, h2, h3, h4, h5, h6,
+        .hero h1, .project-title, .section-title {
+            font-weight: 600;
+        }
+
+        .subheading,
+        .section-label,
+        .hero-tagline,
+        .project-meta,
+        .tagline,
+        .hero p,
+        .section-subtitle {
+            font-weight: 500;
         }
 
         .bebas {
             font-family: 'Space Grotesk', sans-serif !important;
-            font-weight: 700;
+            font-weight: 600;
             letter-spacing: 0.05em;
             text-transform: uppercase;
         }
@@ -299,7 +307,7 @@
             top: 0;
             left: 0;
             width: 100%;
-            height: 90px;
+            height: 70px;
             background: rgba(20, 15, 11, 0.85);
             backdrop-filter: blur(12px);
             border-bottom: 0.5px solid var(--color-border);
@@ -480,7 +488,7 @@
             overflow: hidden !important;
             scrollbar-width: none;
             -ms-overflow-style: none;
-            padding-top: 90px;
+            padding-top: 70px;
         }
 
         #hero {
@@ -1056,12 +1064,17 @@
         }
 
         .project-genre {
-            color: #C084FC;
-            font-size: 14px;
-            margin-bottom: 10px;
-            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.9);
+            color: #E9D5FF;
+            font-size: 13px;
+            margin-bottom: 12px;
             font-weight: 700;
             letter-spacing: 0.15em;
+            display: inline-block;
+            padding: 4px 10px;
+            background: rgba(11, 15, 25, 0.85);
+            border: 1px solid rgba(192, 132, 252, 0.5);
+            border-radius: 4px;
+            backdrop-filter: blur(4px);
         }
 
         .premium-projects .project-genre {
@@ -2567,6 +2580,25 @@
         }
 
         @media (max-width: 768px) {
+            .hero {
+                height: auto !important;
+                min-height: 100vh;
+                padding-top: 105px !important;
+                padding-bottom: 50px !important;
+                align-items: flex-start !important;
+            }
+
+            .hero-content {
+                margin-top: 10px !important;
+            }
+
+            .hero-tagline {
+                display: block !important;
+                margin-bottom: 16px !important;
+                font-size: 13px !important;
+                letter-spacing: 0.08em !important;
+            }
+
             .back-to-top {
                 bottom: 20px;
                 right: 20px;
@@ -3492,7 +3524,7 @@
                                         <div class="timeline-img-bg" style="background-image: url('assets/images/luthier-repair.png'); background-size: cover; background-position: center; height: 100%; transition: transform 0.6s ease;"></div>
                                     </div>
                                 </div>
-                                <div style="position: absolute; left: 50%; top: 50%; width: 14px; height: 14px; background: var(--color-primary); border-radius: 50%; transform: translate(-50%, -50%); border: 3px solid var(--color-bg-surface); box-shadow: 0 0 10px var(--color-primary-glow);"></div>
+                                <div class="timeline-dot" style="position: absolute; left: 50%; top: 50%; width: 14px; height: 14px; background: var(--color-primary); border-radius: 50%; transform: translate(-50%, -50%); border: 3px solid var(--color-bg-surface); box-shadow: 0 0 10px var(--color-primary-glow); grid-column: 1 / -1; z-index: 2;"></div>
                             </div>
 
                             <!-- Milestone 2 -->
@@ -3507,7 +3539,7 @@
                                     <h3 class="cormorant" style="font-size: 26px; margin: 10px 0;">Beverly Hills Flagship</h3>
                                     <p class="mono" style="font-size: 13px; line-height: 1.6; color: var(--color-text-muted);">Allegro expands into its flagship Wilshire Blvd showroom, introducing a hand-selected collection of premium grand pianos and designer acoustic guitars.</p>
                                 </div>
-                                <div style="position: absolute; left: 50%; top: 50%; width: 14px; height: 14px; background: var(--color-primary); border-radius: 50%; transform: translate(-50%, -50%); border: 3px solid var(--color-bg-surface); box-shadow: 0 0 10px var(--color-primary-glow);"></div>
+                                <div class="timeline-dot" style="position: absolute; left: 50%; top: 50%; width: 14px; height: 14px; background: var(--color-primary); border-radius: 50%; transform: translate(-50%, -50%); border: 3px solid var(--color-bg-surface); box-shadow: 0 0 10px var(--color-primary-glow); grid-column: 1 / -1; z-index: 2;"></div>
                             </div>
 
                             <!-- Milestone 3 -->
@@ -3522,7 +3554,7 @@
                                         <div class="timeline-img-bg" style="background-image: url('assets/images/band-fleet.png'); background-size: cover; background-position: center; height: 100%; transition: transform 0.6s ease;"></div>
                                     </div>
                                 </div>
-                                <div style="position: absolute; left: 50%; top: 50%; width: 14px; height: 14px; background: var(--color-primary); border-radius: 50%; transform: translate(-50%, -50%); border: 3px solid var(--color-bg-surface); box-shadow: 0 0 10px var(--color-primary-glow);"></div>
+                                <div class="timeline-dot" style="position: absolute; left: 50%; top: 50%; width: 14px; height: 14px; background: var(--color-primary); border-radius: 50%; transform: translate(-50%, -50%); border: 3px solid var(--color-bg-surface); box-shadow: 0 0 10px var(--color-primary-glow); grid-column: 1 / -1; z-index: 2;"></div>
                             </div>
                         </div>
                     </div>
@@ -3657,7 +3689,7 @@
             </section>
 
             <!-- Locations & Map Section -->
-            <section class="reveal container" style="border-top: 0.5px solid var(--color-border); padding: 80px 0; margin-top: 60px;">
+            <section class="reveal container" style="border-top: 0.5px solid var(--color-border); padding-top: 80px; padding-bottom: 80px; margin-top: 60px;">
                 <div class="contact-locations-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start;">
                     <!-- Locations Info & Socials -->
                     <div>
@@ -4241,12 +4273,8 @@
                     <ul class="footer-links mono" style="font-size: 14px;">
                         <li><a href="#home" onclick="showPage('home')">Home</a></li>
                         <li><a href="#tools" onclick="showPage('tools')">Rentals</a></li>
-                        <li><a href="#about" onclick="showPage('about')">About Us</a></li>
                         <li><a href="#services" onclick="showPage('services')">Services</a></li>
-                        <li><a href="#projects" onclick="showPage('projects')">Showroom</a></li>
-                        <li><a href="#premium" onclick="showPage('premium')">Custom Shop</a></li>
                         <li><a href="#contact" onclick="showPage('contact')">Contact</a></li>
-                        <li><a href="login.html">Portal</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
@@ -4259,11 +4287,23 @@
                 </div>
                 <div class="footer-col">
                     <h4>Store Info</h4>
-                    <ul class="footer-links mono" style="font-size: 14px;">
-                        <li>8840 Wilshire Blvd, Beverly Hills, CA</li>
-                        <li>+1 (310) 555-0150</li>
-                        <li>info@allegromusic.com</li>
-                        <li style="margin-top: 10px; color: var(--color-primary); font-weight: 600;">Mon - Sat: 10AM - 7PM</li>
+                    <ul class="footer-links mono" style="font-size: 14px; list-style: none; padding-left: 0;">
+                        <li style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 3px;"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>8840 Wilshire Blvd, Beverly Hills, CA</span>
+                        </li>
+                        <li style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <span>+1 (310) 555-0150</span>
+                        </li>
+                        <li style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <span>info@allegromusic.com</span>
+                        </li>
+                        <li style="display: flex; align-items: center; gap: 10px; margin-top: 10px; color: var(--color-primary); font-weight: 600;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            <span>Mon - Sat: 10AM - 7PM</span>
+                        </li>
                     </ul>
                 </div>
             </div>
