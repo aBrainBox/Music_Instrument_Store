@@ -1479,10 +1479,20 @@
         }
 
         body.rtl .hero-content,
-        body.rtl .hero-content h1,
         body.rtl .hero-content p,
         body.rtl .hero-content .hero-tagline {
             text-align: right !important;
+        }
+
+        body.rtl .hero-content h1 {
+            text-align: center !important;
+        }
+
+        body.rtl #tools-view .hero-content,
+        body.rtl #tools-view .hero-content h1,
+        body.rtl #tools-view .hero-content p,
+        body.rtl #tools-view .hero-content .hero-tagline {
+            text-align: center !important;
         }
 
         body.rtl .timeline-container {
@@ -2335,6 +2345,10 @@
             position: relative;
             padding-left: 40px;
             margin-top: 60px;
+        }
+
+        #about-view .timeline-container {
+            padding-left: 0;
         }
 
         .timeline-line {
